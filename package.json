@@ -1,0 +1,22 @@
+{
+  "name": "com.charsui.chartools",
+  "version": "0.0.1",
+  "displayName": "CharTools",
+  "description": "",
+  "dependencies": {
+  },
+  "keywords": [
+    "charsui",
+    "char",
+    "tool",
+    "tools"
+  ],
+  "author": {
+    "name": "CharSui",
+    "email": "charcharsui@gmail.com",
+    "url": "https://github.com/HikariXP"
+  },
+  
+  "samples": [
+  ]
+}
